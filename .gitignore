@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+lab07/results/restored_*
